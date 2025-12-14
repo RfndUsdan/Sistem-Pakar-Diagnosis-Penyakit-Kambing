@@ -104,7 +104,7 @@ if(isset($_POST['proses'])){
                     <!-- table data gejala -->
                     <div class="form-group">
                         <label for="">Pilih gejala-gejala kambing client</label>
-                        <table class="table table-bordered">
+                        <table class="table table-bordered table-striped">
                             <thead>
                                 <tr>
                                     <th width="50px"></th>

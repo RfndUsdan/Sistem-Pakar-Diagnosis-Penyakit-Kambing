@@ -30,7 +30,7 @@ $row = $result->fetch_assoc();
 
                         <!-- table gejala2 -->
                         <label for="">Gejala-gejala penyakit</label>
-                        <table class="table table-bordered">
+                        <table class="table table-bordered table-striped">
                         <thead>
                         <tr>
                             <th width="40px">No.</th>

@@ -23,7 +23,7 @@ $row = $result->fetch_assoc();
     
                         <!-- table gejala2 -->
                         <label for="">Gejala-gejala yang dipilih</label>
-                        <table class="table table-bordered">
+                        <table class="table table-bordered table-striped table-hover">
                         <thead>
                         <tr>
                             <th width="40px">No.</th>
@@ -52,7 +52,7 @@ $row = $result->fetch_assoc();
 
                         <!-- hasil konsultasi -->
                         <label for="">Hasil Konsultasi Penyakit</label>
-                        <table class="table table-bordered">
+                        <table class="table table-bordered table-striped table-hover">
                         <thead>
                         <tr>
                             <th width="40px">No.</th>

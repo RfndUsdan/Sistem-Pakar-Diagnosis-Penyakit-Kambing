@@ -1,7 +1,7 @@
 <div class="card">
   <div class="card-header bg-primary text-white border-dark"><strong>Basis Hasil Konsultasi</strong></div>
   <div class="card-body">
-    <table class="table table-bordered" id="myTable">
+    <table class="table table-bordered table-striped table-hover" id="myTable">
     <thead>
       <tr>
         <th width="30px">No.</th>

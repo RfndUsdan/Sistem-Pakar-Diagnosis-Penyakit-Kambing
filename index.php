@@ -110,7 +110,7 @@ include "config.php";
 
         <div class="footer-col">
             <h2>SPFC</h2>
-            <p>Sistem Pakar Flu & Covid dengan metode Forward Chaining dan Certainty Factor.</p>
+            <p>Solusi cepat bantu peternak mendeteksi penyakit kambing sejak dini.</p>
         </div>
 
         <div class="footer-col">

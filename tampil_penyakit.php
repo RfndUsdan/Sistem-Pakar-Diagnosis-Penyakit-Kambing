@@ -2,7 +2,7 @@
   <div class="card-header bg-primary text-white border-dark"><strong>Halaman Data Penyakit</strong></div>
   <div class="card-body">
     <a class="btn btn-primary mb-2" href="?page=penyakit&action=tambah">Tambah</a>
-    <table class="table table-bordered" id="myTable">
+    <table class="table table-bordered table-striped table-hover" id="myTable">
     <thead>
       <tr>
         <th width="30px">No.</th>
